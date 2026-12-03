@@ -1,4 +1,32 @@
-# Class Compass v2.4 — Shared School Profile
+# Class Compass v2.5 — Adaptive Planner
+
+## Install / update
+
+Replace `index.html` and `README.md` in the existing `class-compass` repository on GitHub. Keep the same GitHub Pages URL and browser profile. Back up the personal planner before updating. No PlayForge homepage change is required. The app includes a Back to PlayForge link.
+
+### Three planning styles
+
+- **Guided Planner:** large horizontal choices, quick class check-ins, ongoing work, prior activity, completion vs. submission, and optional next-step notes. Choose an existing assignment to update it rather than entering it again. Confirmed deadlines create dated assignments; unknown or absent deadlines stay in Continue / clarify without a fabricated date. Update a follow-up to confirm a date, or dismiss it without deleting daily history. Existing confirmed due dates are not erased by an unsure answer. A student can add multiple activities in the same period.
+- **Simple Planner:** retains the previous quick-entry daily planner, with the shared attention overview.
+- **Detailed Planner:** retains the existing quick planner plus an expanded assignment workspace and access to existing advanced controls, project checklists, reports, calendar and tools.
+
+Switch styles on Today at any time. The same personal or demo data is used for all three styles; existing set-up personal planners default to Simple, while new personal planners and the example planner default to Guided. These are preferences, not ability levels.
+
+### Everyday workflow
+
+Use the quick class buttons on Today or the class cards further down. Record what you did, indicate progress, choose what happens next, and confirm the due date if known. Finish and submit are separate states. The app does not submit assignments. The class card displays recent activity and ongoing work. Check **Continue / clarify** for undated work and questions, including in Simple or Detailed mode. Use **Teacher display** for a temporary editable projector prompt; it does not sync to students or store the projection text.
+
+### Storage and limitations
+
+The original schema and local storage keys are unchanged. The new planning preference and undated follow-ups are included in full JSON backups and year archives; undated follow-ups are shown on Today, not placed on the deadline calendar or included as dated assignment CSV rows. Dated assignments use the existing calendar, reports and project tools. Daily entries remain available in the original reporting system. Data stays in the browser profile; no Google Classroom connection, login, cloud sync or automatic student submissions are included. Changing browser profiles, devices or origin can make locally stored data inaccessible. Export backups regularly. Existing school schedule sharing with Class Tempo is retained.
+
+### Verification
+
+Tested the replacement HTML in desktop Chromium using simulated local storage: existing personal data and custom bell settings, isolated demo data, all three modes, guided entry with unknown deadline, later confirmation, duplicate prevention, finished vs. submitted, daily record creation, mode persistence after simulated reload, teacher display, full JSON export, and 390px responsive width. JavaScript syntax and page execution were checked. Actual managed Chromebook behavior, real GitHub Pages persistence, and live Class Tempo synchronization have not been tested with this release. Test using a fictional student or a backed-up personal planner before classroom deployment.
+
+---
+
+## Previous release documentation — v2.4 Shared School Profile
 
 Class Compass retains its v2.3 class countdown, quick shortcuts, recurring plans, weekly reports, and simplified navigation. No Learning Hub change is needed.
 
