@@ -1,3 +1,16 @@
+# Class Compass v2.6 — Easier every day
+
+An additive usability update to v2.5. Replace `index.html` and `README.md` in the existing Class Compass repository. Keep the same site URL; no PlayForge home update is required. Export a backup first.
+
+- Quick check-in and class jump buttons use the saved class colors with calculated black/white text contrast. Text still identifies each class and whether it is saved; color is not the only indicator.
+- Guided, Simple and Detailed stay available in Settings → Planning style. The daily style chooser appears on the first three distinct local dates using a configured personal planner (not three reloads), then moves to Settings. Hide choices removes it immediately; the small Settings shortcut remains. The sample always exposes the three styles for practice.
+- The sample banner disappears once a personal planner has been set up. Open the sample in Settings; its banner keeps a return-to-personal button. Sample and personal data remain separate.
+- The Guided dashboard puts quick class check-in first and uses shorter, more concrete questions and labels. The workflow and saved task status codes are unchanged.
+- All existing storage keys, schema version, backup formats, calendar, class colors, bell schedules, and PlayForge navigation are retained. New style-introduction preferences are additive fields inside the existing backup.
+- No Google Classroom integration or cross-device sync. Real managed Chromebook behavior still needs testing.
+
+---
+
 # Class Compass v2.5 — Adaptive Planner
 
 ## Install / update
